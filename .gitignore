@@ -1,0 +1,65 @@
+# Environment variables & secrets
+.env
+*.env
+**/.env
+
+# Network Captures & Large Files
+*.har
+**/*.har
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Output & Account Data (Amankan data akun pengguna)
+results/*.txt
+!results/.gitkeep
+data/*.txt
+!data/.gitkeep
+canva/results/*.txt
+!canva/results/.gitkeep
+canva/data/*.txt
+!canva/data/.gitkeep
+canva/data/linkcashier.txt
+alightmotion/data/*.txt
+!alightmotion/data/.gitkeep
+alightmotion/results/*.txt
+!alightmotion/results/.gitkeep
+bottele/results/
+!bottele/results/.gitkeep
+bottele/canva/results/*.txt
+!bottele/canva/results/.gitkeep
+bottele/canva/data/*.txt
+!bottele/canva/data/.gitkeep
+bottele/canva/click.txt
+bottele/canva/elemen.html
+
+# Debug artifacts
+**/debug/
+*.png
+*.html
+
+# Playwright & Browsers
+.cache/
+test-results/
+playwright-report/
+
+# IDE & Editor
+.vscode/
+.idea/
+*.sublime-workspace
+*.swp
+
+# Archives
+*.zip
+*.tar.gz
+*.tar
